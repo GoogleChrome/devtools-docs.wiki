@@ -183,5 +183,6 @@ Some of the links below are older, or cover specific use cases
 * Jeff Chasin 
     * ‏@JeffChasin
     * [http://jdc.is/coding/save-time-with-chrome-dev-tools/](http://jdc.is/coding/save-time-with-chrome-dev-tools/) 
-* 
+* nik mihalick
+  * http://shortpgh.com/devtools/
 * 
