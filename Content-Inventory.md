@@ -91,6 +91,13 @@ monitorEvents types
 [https://github.com/spect88/backbone-devtools](https://github.com/spect88/backbone-devtools)
 [http://sokolovstas.github.io/SublimeWebInspector/](http://sokolovstas.github.io/SublimeWebInspector/)
 
+## Theming
+
+* [http://darcyclarke.me/design/skin-your-chrome-inspector/](http://darcyclarke.me/design/skin-your-chrome-inspector/)
+* [https://github.com/mauricecruz/zero-base-themes](https://github.com/mauricecruz/zero-base-themes)
+* [https://github.com/s10wen/SO-Dark-Monokai-v3](https://github.com/s10wen/SO-Dark-Monokai-v3)
+* [http://simonowendesign.co.uk/blog/2014/03/12/chrome-dev-tools-theming-with-zero-base-themes/](http://simonowendesign.co.uk/blog/2014/03/12/chrome-dev-tools-theming-with-zero-base-themes/)
+
 ## Videos
 ### developers.google.com
 
@@ -115,8 +122,6 @@ monitorEvents types
 [http://www.youtube.com/watch?v=hAzhayTnhEI](http://www.youtube.com/watch?v=hAzhayTnhEI)
  Jank Buster I/O 2012
 	[http://vimeo.com/53073654](http://vimeo.com/53073654) Patrick Dubroy at Oredev
-
-* [http://darcyclarke.me/design/skin-your-chrome-inspector/](http://darcyclarke.me/design/skin-your-chrome-inspector/)
 
 Some of the links below are older, or cover specific use cases
 
