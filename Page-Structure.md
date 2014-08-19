@@ -16,6 +16,8 @@ Docs often need images or other items to supplement the writing so things are mo
 
 Remember when marking up aids in the documentation to use `figure` elements. Also, please try to include a `figcaption` to describe what the aid is trying to convey or what it is displaying. Simple images for quick reference (such as buttons) may be inserted within the text immediately after what the button triggers or represents.
 
+Try to default to using the [Web Starter Kit demo page](http://google.github.io/web-starter-kit/hello-world/) for screenshots. However, if you are showing off a complex topic such as [JS Debugging](https://developer.chrome.com/devtools/docs/javascript-debugging) then please use the most appropriate demo. Just make sure the demo is publicly available so others can follow along.
+
 # Page Objects
 
 Think of the whole documentation as an object oriented program. Each page is its own object that inherits from a base class. A little bit of cross-documenting is fine but too much duplication is frowned upon. Instead of duplicating content in the many places it is applicable, find a single place in the docs the content best belongs. Then reference that location in other places for getting more detail.
