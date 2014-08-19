@@ -14,7 +14,7 @@ While not all pages will need these sections, they are the Headings to be used w
 
 Docs often need images or other items to supplement the writing so things are more clear to developers. When writing make sure to not have content depend upon the aids. Text content should be all that is required to understand the feature as much as possible.
 
-Remember when marking up aids in the documentation to use figure elements. Also, please try to include a figcaption to describe what the aid is trying to convey or what it is displaying. Simple images for quick reference (such as buttons) may be inserted within the text immediately after what the button triggers or represents.
+Remember when marking up aids in the documentation to use `figure` elements. Also, please try to include a `figcaption` to describe what the aid is trying to convey or what it is displaying. Simple images for quick reference (such as buttons) may be inserted within the text immediately after what the button triggers or represents.
 
 # Page Objects
 
