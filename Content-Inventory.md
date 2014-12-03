@@ -9,7 +9,6 @@ High priority answers people want
 ## Tips and Tricks
 
 [http://devtoolsecrets.com/](http://devtoolsecrets.com/)
-[http://blog.joocode.com/browsers/12-things-about-the-webkit-inspector-i-didnt-know/](http://blog.joocode.com/browsers/12-things-about-the-webkit-inspector-i-didnt-know/)
 [http://jtaby.com/2012/04/23/modern-web-development-part-1.html](http://jtaby.com/2012/04/23/modern-web-development-part-1.html)
 <!-- No converter for: FOOTNOTE -->
 [http://www.igvita.com/slides/2012/devtools-tips-and-tricks/#1](http://www.igvita.com/slides/2012/devtools-tips-and-tricks/#1)
