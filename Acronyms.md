@@ -1,7 +1,7 @@
 Useful DevTools related acronyms:
 
-- DT = devtools
-- DCC = devtools.chrome.com
-- DGC = developers.google.com
-- WF = web fundamentals
+- DT = DevTools
+- DCC = [devtools.chrome.com](https://developer.chrome.com/devtools/index)
+- DGC = [developers.google.com](https://developers.google.com/)
+- WF = [Web Fundamentals](https://developers.google.com/web/fundamentals/)
 - IA = information architecture
