@@ -5,3 +5,5 @@ Useful DevTools related acronyms:
 - DGC = [developers.google.com](https://developers.google.com/)
 - WF = [Web Fundamentals](https://developers.google.com/web/fundamentals/)
 - IA = information architecture
+- FTUE = first time user experience
+- FRE = first run experience
