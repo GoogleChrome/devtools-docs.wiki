@@ -7,3 +7,4 @@ Useful DevTools related acronyms:
 - IA = information architecture
 - FTUE = first time user experience
 - FRE = first run experience
+- GH = GitHub
