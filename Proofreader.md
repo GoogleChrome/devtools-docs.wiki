@@ -10,3 +10,9 @@ Validation results should be available under a minute after PR was created, but 
 Spellchecker may complain about words and names that are correct but are missing from the dictionary. These words should be added to [devtools-docs.dic](https://github.com/GoogleChrome/devtools-docs/blob/master/devtools-docs.dic) (note that number at the top of the file should be manually increased with each word).
 
 Write-good (responsible for non-spelling suggestions) can be configured. Currently it does perform all checks listed [here](https://github.com/btford/write-good#checks).
+
+## Configuration files
+- `.travis.yml` - Travis CI configuration file
+- `devtools-docs.dic` - dictionary of DevTools specific words (far from complete)
+- `package.json` - tells Travis CI how to run tests and what's required to run them (proofreader)
+- `proofreader-settings.json` - proofreader settings (which tags should be validated, what dictionaries should be used)
