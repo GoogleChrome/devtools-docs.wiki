@@ -8,3 +8,4 @@ Useful DevTools related acronyms:
 - FTUE = first time user experience
 - FRE = first run experience
 - GH = GitHub
+- GDE = [google developer expert](https://developers.google.com/experts/)
