@@ -81,7 +81,8 @@ monitorEvents types
 
 ## Extensions
 
-[http://www.netmagazine.com/features/33-fantastic-chrome-extensions](http://www.netmagazine.com/features/33-fantastic-chrome-extensions)
+[The 25 best Google Chrome extensions for web designers](http://www.creativebloq.com/web-design/google-chrome-extensions-21410570)
+[http://www.netmagazine.com/features/33-fantastic-chrome-extensions](http://www.creativebloq.com/netmag/33-fantastic-chrome-extensions-10126030)
 [http://pagespeed-velocity2011.appspot.com/#1](http://pagespeed-velocity2011.appspot.com/#1)
 [http://addyosmani.com/blog/devtools-extensions-for-webapp-developers/](http://addyosmani.com/blog/devtools-extensions-for-webapp-developers/)
 [https://chrome.google.com/webstore/detail/javascript-errors-notifie/jafmfknfnkoekkdocjiaipcnmkklaajd](https://chrome.google.com/webstore/detail/javascript-errors-notifie/jafmfknfnkoekkdocjiaipcnmkklaajd)
