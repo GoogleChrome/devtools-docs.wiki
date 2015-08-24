@@ -9,3 +9,4 @@ Useful DevTools related acronyms:
 - FRE = first run experience
 - GH = GitHub
 - GDE = [google developer expert](https://developers.google.com/experts/)
+- PRD = Product Requirement Document
