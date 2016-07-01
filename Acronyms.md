@@ -10,3 +10,5 @@ Useful DevTools related acronyms:
 - GH = GitHub
 - GDE = [google developer expert](https://developers.google.com/experts/)
 - PRD = Product Requirement Document
+
+Also, see [Acronyms section on chromium.org](https://www.chromium.org/glossary).
